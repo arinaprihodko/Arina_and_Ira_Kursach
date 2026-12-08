@@ -1,0 +1,14 @@
+# Исключаем временные файлы Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Исключаем файлы с секретами (пароли от БД)
+appsettings.Development.json
+secrets.json
+
+# Исключаем системный мусор
+.DS_Store
+Thumbs.db

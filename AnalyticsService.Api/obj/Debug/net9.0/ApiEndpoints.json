@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "AnalyticsService.Api.Controllers.AnalyticsController",
+    "Method": "GetStat",
+    "RelativePath": "api/analytics/{productId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

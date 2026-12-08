@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "NotificationService.Api.Controllers.NotificationsController",
+    "Method": "Health",
+    "RelativePath": "api/notifications/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "NotificationService.Api.Controllers.NotificationsController",
+    "Method": "TestEmail",
+    "RelativePath": "api/notifications/test-email",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "NotificationService.Api.Controllers.TestEmailRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

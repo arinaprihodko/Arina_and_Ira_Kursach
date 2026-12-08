@@ -1,0 +1,166 @@
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\appsettings.Development.json
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\appsettings.json
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.staticwebassets.endpoints.json
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.exe
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.deps.json
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.runtimeconfig.json
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.pdb
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Google.Protobuf.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Grpc.Core.Api.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Grpc.Net.Client.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Grpc.Net.Common.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Api.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Extensions.Hosting.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Instrumentation.AspNetCore.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Instrumentation.Http.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\RabbitMQ.Client.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.File.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.OpenTelemetry.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.IO.Pipelines.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Text.Json.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.csproj.AssemblyReference.cache
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.AssemblyInfoInputs.cache
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.AssemblyInfo.cs
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.csproj.CoreCompileInputs.cache
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\scopedcss\bundle\NotificationService.Api.styles.css
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.build.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.development.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\Notifica.E58820FC.Up2Date
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\refint\NotificationService.Api.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.pdb
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.genruntimeconfig.cache
+D:\Projects C#\GreenMarket\NotificationService.Api\obj\Debug\net9.0\ref\NotificationService.Api.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\MailKit.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\MimeKit.Core.dll
+D:\Projects C#\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\appsettings.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.staticwebassets.endpoints.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.exe
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.deps.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.runtimeconfig.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\NotificationService.Api.pdb
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Google.Protobuf.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Grpc.Core.Api.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Grpc.Net.Client.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Grpc.Net.Common.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\MailKit.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\MimeKit.Core.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Api.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Api.ProviderBuilderExtensions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Exporter.OpenTelemetryProtocol.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Extensions.Hosting.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Instrumentation.AspNetCore.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\OpenTelemetry.Instrumentation.Http.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\RabbitMQ.Client.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.AspNetCore.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.File.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Serilog.Sinks.OpenTelemetry.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.IO.Pipelines.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.AssemblyInfo.cs
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\scopedcss\bundle\NotificationService.Api.styles.css
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\Notifica.E58820FC.Up2Date
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\refint\NotificationService.Api.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.pdb
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\NotificationService.Api.genruntimeconfig.cache
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\obj\Debug\net9.0\ref\NotificationService.Api.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\User\Desktop\GreenMarket\NotificationService.Api\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll

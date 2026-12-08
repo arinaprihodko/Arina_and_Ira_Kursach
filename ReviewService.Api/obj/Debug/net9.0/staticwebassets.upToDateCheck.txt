@@ -1,0 +1,6 @@
+wwwroot\images\0494a2f1-20b5-42a1-a306-83cdb5ed5783.png
+wwwroot\images\f4456f96-6872-47eb-828b-833158f672cf.png
+wwwroot\images\6e72a71e-cf3d-42ce-8867-2d06ca7c7f68.htm
+wwwroot\images\6aaa0e9b-2afc-41f2-9e32-5f88b3acc925.pdf
+wwwroot\images\73fdc398-655c-4e0d-a7a8-860dba3c45a0.jpg
+C:\Users\User\Desktop\GreenMarket\ReviewService.Api\wwwroot\images\6e72a71e-cf3d-42ce-8867-2d06ca7c7f68.htm
